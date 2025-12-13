@@ -85,4 +85,17 @@ public class Account implements AccountService {
             lock.unlock();
         }
     }
+
+    /**
+     * helper methode for tests
+     * @return account balance
+     */
+    public int getBalance() {
+        lock.lock();
+        try {
+            return balance;
+        } finally {
+            lock.unlock();
+        }
+    }
 }
