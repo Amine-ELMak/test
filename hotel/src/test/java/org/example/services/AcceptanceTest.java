@@ -50,7 +50,7 @@ class AcceptanceTest {
 
         System.out.println("Print All : ");
         service.printAll();
-        System.out.println("Print All Users : ");
+        System.out.println("\nPrint All Users : ");
         service.printAllUsers();
 
     }
